@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Alarm Clock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <!--Project: Smart Alarm Clock
+Developer: Rahul Kumar Yadav
+Year: 2026 
+-->
+
+<div class="container">
+    <h1>⏰ Smart Alarm Clock</h1>
+
+    <div id="clock">00:00:00</div>
+
+    <input type="time" id="alarmTime">
+    <button onclick="setAlarm()">Set Alarm</button>
+
+    <ul id="alarmList"></ul>
+
+      <ul id="alarmList"></ul>
+
+<h2>⏱ Stopwatch</h2>
+<div id="stopwatch">00:00:00</div>
+<button onclick="startSW()">Start</button>
+<button onclick="pauseSW()">Pause</button>
+<button onclick="resetSW()">Reset</button>
+
+<h2>⏳ Countdown Timer</h2>
+<input type="number" id="minutes" placeholder="Minutes">
+<button onclick="startTimer()">Start Timer</button>
+<div id="timer"></div>
+
+<button onclick="toggleMode()">🌙 Toggle Mode</button>
+
+
+
+
+
+
+    <button onclick="toggleMode()">🌙 Toggle Mode</button>
+</div>
+
+<audio id="alarmSound" src="alarm.mp3"></audio>
+
+<script src="script.js"></script>
+
+<footer class="footer">
+    <p>© 2026 Smart Alarm Clock</p>
+    <p>Developed by <span>Rahul Kumar Yadav</span></p>
+</footer>
+
+</body>
+</html>
